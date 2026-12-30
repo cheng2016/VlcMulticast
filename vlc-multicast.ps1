@@ -105,6 +105,7 @@ function Resolve-InstalledVlcPath {
         )) {
         if ([System.IO.File]::Exists($candidate)) { return $candidate }
     }
+    # macOS 请使用 ./vlc-multicast.sh，不要在 Windows PowerShell 里填 Mac 路径。
     return ''
 }
 
