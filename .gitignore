@@ -1,0 +1,16 @@
+# runtime
+logs/
+state.json
+*.log
+
+# local / OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# accidental media / archives
+*.ts
+*.zip
+*.7z
+VLC/

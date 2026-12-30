@@ -1,0 +1,22 @@
+﻿{
+  "schemaVersion": 1,
+  "vlcPath": "",
+  "ttl": 1,
+  "networkConfirmed": true,
+  "streams": [
+    {
+      "id": 1,
+      "name": "频道1",
+      "file": "C:\\Users\\ex_zhenjia.cheng\\Downloads\\HK  马会测试视频\\4K.ts",
+      "group": "239.10.10.1",
+      "port": 5000
+    },
+    {
+      "id": 2,
+      "name": "频道2",
+      "file": "C:\\Users\\ex_zhenjia.cheng\\Downloads\\HK  马会测试视频\\HD video.ts",
+      "group": "239.10.10.2",
+      "port": 5000
+    }
+  ]
+}
